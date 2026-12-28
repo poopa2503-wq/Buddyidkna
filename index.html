@@ -1,0 +1,298 @@
+<!DOCTYPE html> <!-- ประกาศว่าใช้มาตรฐาน HTML5 -->
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e8f2f5">
+
+  <title>Little Princess Letter</title>
+
+  <!-- เชื่อมต่อไฟล์ CSS -->
+  <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+  <!-- ========================================= -->
+  <!-- 0. BACKGROUND MUSIC : ระบบเพลงพื้นหลัง -->
+  <!-- ========================================= -->
+
+  <audio id="bgMusic" loop preload="auto">
+   <source src="music/backgroung.mp3" type="audio/mpeg">
+    เบราว์เซอร์ของคุณไม่รองรับระบบเล่นเพลง
+  </audio>
+
+
+  <!-- ========================================= -->
+  <!-- 1. LOADING SCREEN : หน้าจอโหลด -->
+  <!-- ========================================= -->
+
+  <div id="loader">
+
+    <div class="loader-content">
+
+      <div class="loader-icon">✉️</div>
+
+      <h2>😺🧸แมวน้อยมาส่งพัสดุครับพี่</h2>
+
+      <p>พัสดุกำลังถูกจัดส่งจากดาวแมว...</p>
+
+      <div class="loading-bar">
+        <span></span>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ========================================= -->
+  <!-- 2. BACKGROUND : พื้นหลังตกแต่ง -->
+  <!-- ========================================= -->
+
+  <div class="background-decor">
+
+    <span>✦</span>
+    <span>♡</span>
+    <span>✧</span>
+    <span>❀</span>
+    <span>✦</span>
+
+  </div>
+
+
+  <!-- ========================================= -->
+  <!-- 3. CHIBI : ตัวละครเดินเล่น -->
+  <!-- ========================================= -->
+
+  <div class="chibi-walk">
+
+    <div class="chibi">
+
+      <img
+        width="60px"
+        src="imgchibi/chen-qianyu-zone-out.gif"
+        alt="Chibi"
+      />
+
+    </div>
+
+    <span class="chibi-name">\°•°/</span>
+
+  </div>
+
+
+  <!-- ========================================= -->
+  <!-- 4. MAIN : พื้นที่เว็บไซต์หลัก -->
+  <!-- ========================================= -->
+
+  <main class="website">
+
+
+    <!-- ======================================= -->
+    <!-- PAGE 1 : หน้าเปิดจดหมาย -->
+    <!-- ======================================= -->
+
+    <section id="page1" class="page active">
+
+      <div class="card">
+
+        <div class="top-label">✧คนทำกำลังง่วงได้โปรดเข้าจาย✧</div>
+
+        <div class="date">การ์ดอวยพรบัดดี้นะ♡</div>
+
+        <h1>Dear you na</h1>
+
+        <p class="subtitle">มีจดหมายมาส่งครับพี่!</p>
+
+
+        <!-- ซองจดหมาย -->
+
+        <div class="envelope-area">
+
+          <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+
+              <span>For mybuddy</span>
+
+              <span>😾</span>
+
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-seal">♡</div>
+
+          </div>
+
+        </div>
+
+
+        <p class="instruction">
+          มีอารายจาบอก...<br>
+          ทำโดย chatgpt + แมวสักตัว<br>
+          กดเพลงและแย้วรอสักครูนะ
+        </p>
+
+
+        <button class="main-button" onclick="nextPage(2)">
+          อยากรู้อะเปล่า~~ <span>♡</span>
+        </button>
+
+        <div class="page-number">01 — 03</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ======================================= -->
+    <!-- PAGE 2 : หน้าข้อความจดหมาย -->
+    <!-- ======================================= -->
+
+    <section id="page2" class="page">
+
+      <div class="card letter-card">
+
+        <div class="top-label">✧อยากรู้เองนะ✧</div>
+
+        <h2>teung kun eye</h2>
+
+        <div class="letter-decoration">୨୧</div>
+
+
+        <!-- กล่องแสดงข้อความจดหมาย -->
+
+        <div class="message-box">
+
+          <p id="typing-text"></p>
+
+          <span id="cursor">|</span>
+
+        </div>
+
+
+        <div class="letter-footer">
+          จากกลุ่มดาวแมวผู้เฝ้ามองจากฟากฟ้า
+        </div>
+
+        <div class="page-number">02 — 03</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ======================================= -->
+    <!-- PAGE 3 : หน้ากล่าวขอบคุณ -->
+    <!-- ======================================= -->
+
+    <section id="page3" class="page">
+
+      <div class="card final-card">
+
+        <div class="top-label">✧หน้าสุดท้ายแย้ว✧</div>
+
+        <div class="gift-icon">🎀</div>
+
+        <h1>ขอบคุณนะที่อ่าน</h1>
+
+        <div class="heart-decoration">♡ ✧ ♡</div>
+
+
+        <p class="final-message">
+
+          <img
+            width="50px"
+            src="imgchibi/chikawachina.jpg"
+            alt="Chikawa"
+          />
+
+          <br>
+
+          อุน่าอุน่า
+
+        </p>
+
+
+        <p class="wish">
+
+          สู้วๆนะครับ ขอให้ปีหน้าและต่อๆไปเป็นปีที่ดีสำหรับพี่นะ
+          ขอบคุณที่เหนื่อยนะครับ ขอบคุณสำหรับการแบ่งเศษขนมปัง
+          เบอร์เกอให้ผู้หิวโหยท่าหนึ่งในวันคริสมาตนะ พักผ่อนเยอะๆเด้อ
+
+          <br><br>
+
+          ขอบคุณนะครับ
+
+        </p>
+
+
+        <div class="signature">catLNWZA007</div>
+
+        <div class="page-number">03 — 03</div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- 5. MUSIC CONTROL : ปุ่มควบคุมเพลง -->
+    <!-- ========================================= -->
+
+    <div class="music-control">
+
+      <button id="musicBtn" type="button">
+        🎵 เปิดเพลง
+      </button>
+
+    </div>
+
+
+    <!-- ========================================= -->
+    <!-- 6. NAVIGATION : ปุ่มเปลี่ยนหน้า -->
+    <!-- ========================================= -->
+
+    <nav class="navigation">
+
+      <button id="backBtn" onclick="prevPage()">
+        ←อยากย้อนอาเปล่า
+      </button>
+
+
+      <div class="page-dots">
+
+        <span class="dot active-dot" data-page="1"></span>
+
+        <span class="dot" data-page="2"></span>
+
+        <span class="dot" data-page="3"></span>
+
+      </div>
+
+
+      <button id="nextBtn" onclick="nextPage()">
+        เปิดต่อมุ้ย →
+      </button>
+
+    </nav>
+
+
+  </main>
+
+
+  <!-- ========================================= -->
+  <!-- 7. JAVASCRIPT : เชื่อมไฟล์ระบบเว็บไซต์ -->
+  <!-- ========================================= -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
